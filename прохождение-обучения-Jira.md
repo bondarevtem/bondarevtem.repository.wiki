@@ -1,1 +1,0 @@
-https://training.atlassian.com/free-training-catalog
