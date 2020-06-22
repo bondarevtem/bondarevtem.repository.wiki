@@ -1,5 +1,0 @@
-- Николай Скавенский 
-- Алексей Брин
-- Андрей Доронин Cinema 4D
-- realtime course
-- scream school
